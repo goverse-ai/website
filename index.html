@@ -25,6 +25,18 @@
   <header class="site-header" data-header>
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Verse AI home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 10 10" width="18" height="18" focusable="false">
+            <rect x="0" y="0" width="2" height="2"/>
+            <rect x="8" y="0" width="2" height="2"/>
+            <rect x="0" y="2" width="2" height="2"/>
+            <rect x="8" y="2" width="2" height="2"/>
+            <rect x="2" y="4" width="2" height="2"/>
+            <rect x="6" y="4" width="2" height="2"/>
+            <rect x="4" y="6" width="2" height="2"/>
+            <rect x="4" y="8" width="2" height="2"/>
+          </svg>
+        </span>
         <span class="brand-word">verse</span>
       </a>
 
@@ -67,26 +79,48 @@
           </ul>
         </div>
 
-        <figure class="console" aria-label="Example Verse agent session">
-          <div class="console-bar">
-            <span class="console-title">verse / session 7f2a</span>
+        <figure class="desktop-mock" aria-label="Example Verse agent session">
+          <div class="desktop-bar">
+            <span class="desktop-name">Verse</span>
+            <span class="desktop-apps" aria-hidden="true">
+              <span>Home</span>
+              <span class="is-active">Terminal</span>
+              <span>Chat</span>
+              <span>Hub</span>
+              <span>Observe</span>
+            </span>
             <span class="console-state"><span class="live-dot" aria-hidden="true"></span>running</span>
           </div>
-          <div class="console-body">
-            <div class="console-line line-1"><span class="prompt">$</span> open Verse</div>
-            <div class="console-line line-2 dim">→ ready on this computer</div>
-            <div class="console-line line-3 dim">→ folder: Documents/project</div>
-            <div class="console-line line-4 dim">→ can use files, terminal, browser</div>
-            <div class="console-line line-5 spacer"><span class="signal">●</span> you&nbsp; Map this folder for me</div>
-            <div class="console-line line-6 indent">├ reads README.md</div>
-            <div class="console-line line-7 indent">├ looks through src/</div>
-            <div class="console-line line-8 indent">└ wants to write notes/map.md</div>
-            <div class="console-line line-9 pending"><span class="signal">◌</span> waiting for you to approve<span class="caret" aria-hidden="true"></span></div>
+          <div class="desktop-stage">
+            <div class="desktop-icons" aria-hidden="true">
+              <span><b>Hm</b>Home</span>
+              <span class="is-active"><b>&gt;_</b>Terminal</span>
+              <span><b>Ch</b>Chat</span>
+              <span><b>Hb</b>Hub</span>
+              <span><b>Ob</b>Observe</span>
+            </div>
+            <div class="console desktop-window">
+              <div class="console-bar">
+                <span class="console-title">verse@local:~$</span>
+                <span class="desktop-close" aria-hidden="true">×</span>
+              </div>
+              <div class="console-body">
+                <div class="console-line line-1"><span class="prompt">$</span> open Verse</div>
+                <div class="console-line line-2 dim">→ ready on this computer</div>
+                <div class="console-line line-3 dim">→ folder: Documents/project</div>
+                <div class="console-line line-4 dim">→ can use files, terminal, browser</div>
+                <div class="console-line line-5 spacer"><span class="signal">●</span> you&nbsp; Map this folder for me</div>
+                <div class="console-line line-6 indent">├ reads README.md</div>
+                <div class="console-line line-7 indent">├ looks through src/</div>
+                <div class="console-line line-8 indent">└ wants to write notes/map.md</div>
+                <div class="console-line line-9 pending"><span class="signal">◌</span> waiting for you to approve<span class="caret" aria-hidden="true"></span></div>
+              </div>
+              <figcaption class="console-foot">
+                <span>folder: Documents/project</span>
+                <span>session saved</span>
+              </figcaption>
+            </div>
           </div>
-          <figcaption class="console-foot">
-            <span>folder: Documents/project</span>
-            <span>session saved</span>
-          </figcaption>
         </figure>
       </div>
 
@@ -386,7 +420,21 @@ you: yes</code></pre>
   <footer class="site-footer">
     <div class="shell footer-top">
       <div class="footer-brand">
-        <p class="brand brand-footer"><span class="brand-word">verse</span></p>
+        <p class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 10 10" width="18" height="18" focusable="false">
+              <rect x="0" y="0" width="2" height="2"/>
+              <rect x="8" y="0" width="2" height="2"/>
+              <rect x="0" y="2" width="2" height="2"/>
+              <rect x="8" y="2" width="2" height="2"/>
+              <rect x="2" y="4" width="2" height="2"/>
+              <rect x="6" y="4" width="2" height="2"/>
+              <rect x="4" y="6" width="2" height="2"/>
+              <rect x="4" y="8" width="2" height="2"/>
+            </svg>
+          </span>
+          <span class="brand-word">verse</span>
+        </p>
         <p class="footer-line">An app that can use your computer.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
@@ -404,7 +452,7 @@ you: yes</code></pre>
         </div>
       </nav>
     </div>
-    <div class="footer-mark" aria-hidden="true">verse<span>.</span></div>
+    <div class="footer-mark" aria-hidden="true">verse<span class="footer-pixel">.</span></div>
     <div class="shell footer-bottom">
       <p>Verse AI</p>
       <p>Runs on your computer.</p>
