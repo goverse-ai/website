@@ -413,9 +413,9 @@
 
 .code-window {
   background: var(--color-dark);
-  border: 1px solid var(--color-dark-line-strong);
+  border: var(--brick-border) solid var(--color-dark-line-strong);
   border-radius: var(--radius-lg);
-  overflow: hidden;
+  overflow: visible;
   color: var(--color-dark-text);
   font-family: var(--font-mono);
 }

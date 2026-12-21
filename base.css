@@ -27,9 +27,9 @@ body {
   color: var(--color-text);
   background-color: var(--color-bg);
   background-image:
-    linear-gradient(var(--color-line, color-mix(in oklab, #161611 14%, transparent)) 1px, transparent 1px),
-    linear-gradient(90deg, var(--color-line, color-mix(in oklab, #161611 14%, transparent)) 1px, transparent 1px);
-  background-size: 16px 16px;
+    linear-gradient(var(--color-line, color-mix(in oklab, #161611 14%, transparent)) 2px, transparent 2px),
+    linear-gradient(90deg, var(--color-line, color-mix(in oklab, #161611 14%, transparent)) 2px, transparent 2px);
+  background-size: 32px 32px;
 }
 
 img,

@@ -1,0 +1,175 @@
+/* Subtle brick construction: plates, studs, hard offset. Palette stays cream / ink / orange. */
+
+.brand-mark {
+  position: relative;
+  width: 1.55rem;
+  height: 1.55rem;
+  padding: 0.18rem;
+  border: var(--brick-border) solid var(--color-text);
+  background: var(--color-surface-2);
+  box-shadow: 2px 2px 0 color-mix(in oklab, var(--color-text) 78%, transparent);
+}
+
+.brand-mark::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--color-text);
+  border-radius: 50%;
+  background: var(--stud-fill);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.brand-footer .brand-mark {
+  border-color: var(--color-dark-text);
+  background: var(--color-dark-surface-2);
+  box-shadow: 2px 2px 0 color-mix(in oklab, #000 55%, transparent);
+}
+
+.brand-footer .brand-mark::before {
+  border-color: var(--color-dark-text);
+  background: var(--stud-fill-dark);
+}
+
+.button-primary::before,
+.header-cta::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 10px;
+  right: 10px;
+  height: var(--stud-size);
+  background-image: radial-gradient(circle 4px at 4.5px 4.5px, var(--stud-fill-primary) 0 3.6px, transparent 4px);
+  background-size: var(--stud-pitch) var(--stud-size);
+  background-repeat: repeat-x;
+  pointer-events: none;
+}
+
+.header-cta::before {
+  background-image: radial-gradient(circle 4px at 4.5px 4.5px, var(--stud-fill) 0 3.6px, transparent 4px);
+}
+
+.mobile-nav summary {
+  border-width: var(--brick-border);
+  box-shadow: var(--brick-shadow);
+}
+
+.mobile-nav nav {
+  border-width: var(--brick-border);
+  box-shadow: var(--brick-shadow);
+}
+
+.compare-panel,
+.feature-card,
+.steps li,
+.security-row,
+.primitives,
+.stack-row,
+.desktop-mock,
+.code-window,
+.isolation-visual,
+.file-visual,
+.tool-visual,
+.iso-box,
+.portability-tags li,
+.stack-tags li,
+.security-tag {
+  border-width: var(--brick-border);
+}
+
+.compare-panel,
+.feature-card,
+.steps li,
+.security-row,
+.primitives,
+.stack-row,
+.desktop-mock,
+.code-window {
+  position: relative;
+  box-shadow: var(--brick-shadow);
+}
+
+.stack-row,
+.desktop-mock,
+.code-window {
+  box-shadow: var(--brick-shadow-dark);
+}
+
+.compare-panel::before,
+.feature-card::before,
+.steps li::before,
+.security-row::before,
+.primitives::before,
+.stack-row::before,
+.desktop-mock::before,
+.code-window::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  right: 12px;
+  height: var(--stud-size);
+  background-image: radial-gradient(circle 4px at 4.5px 4.5px, var(--stud-fill) 0 3.6px, transparent 4px);
+  background-size: var(--stud-pitch) var(--stud-size);
+  background-repeat: repeat-x;
+  pointer-events: none;
+}
+
+.stack-row::before,
+.desktop-mock::before,
+.code-window::before {
+  background-image: radial-gradient(circle 4px at 4.5px 4.5px, var(--stud-fill-dark) 0 3.6px, transparent 4px);
+}
+
+.desktop-mock,
+.code-window {
+  overflow: visible;
+}
+
+.desktop-mock .desktop-stage,
+.desktop-mock .desktop-bar,
+.desktop-mock .console-foot,
+.code-window pre,
+.code-window .code-bar,
+.code-window .code-run {
+  overflow: hidden;
+}
+
+.desktop-icons b {
+  border-width: var(--brick-border);
+  box-shadow: 2px 2px 0 color-mix(in oklab, #000 55%, transparent);
+}
+
+.console {
+  border-width: var(--brick-border);
+}
+
+.eyebrow-mark,
+.tick,
+.live-dot {
+  border-radius: 50%;
+}
+
+.tick {
+  width: 0.6rem;
+  height: 0.6rem;
+}
+
+.site-header {
+  border-bottom-width: var(--brick-border);
+}
+
+.contrast-section,
+.quickstart,
+.security {
+  border-top-width: var(--brick-border);
+}
+
+.contrast-section,
+.security {
+  border-bottom-width: var(--brick-border);
+}
