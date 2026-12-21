@@ -1,0 +1,114 @@
+/* Footer */
+
+.site-footer {
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  padding-top: clamp(var(--space-12), 7vw, var(--space-20));
+  overflow: hidden;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-10);
+  padding-bottom: var(--space-12);
+}
+
+.brand-footer {
+  color: var(--color-dark-text);
+}
+
+.brand-footer .brand-mark svg {
+  fill: var(--color-accent-dark);
+}
+
+.footer-line {
+  margin-top: var(--space-4);
+  max-width: 26ch;
+  font-size: var(--text-sm);
+  color: var(--color-dark-muted);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.footer-nav > div {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.footer-heading {
+  margin-bottom: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-dark-muted);
+}
+
+.footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--text-sm);
+  color: var(--color-dark-text);
+}
+
+.site-footer :focus-visible {
+  outline-color: var(--color-accent-dark);
+}
+
+.footer-nav a:hover {
+  color: var(--color-accent-dark);
+}
+
+.footer-mark {
+  padding-inline: 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 28vw, 8rem);
+  font-weight: 800;
+  line-height: 0.68;
+  letter-spacing: -0.07em;
+  color: var(--color-dark-text);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.footer-mark span {
+  color: var(--color-accent-dark);
+}
+
+.footer-pixel {
+  display: inline-block;
+  width: 0.16em;
+  height: 0.16em;
+  margin-left: 0.06em;
+  overflow: hidden;
+  background: var(--color-accent-dark);
+  color: transparent;
+  vertical-align: 0.08em;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--color-dark-line);
+  margin-top: var(--space-6);
+}
+
+.footer-bottom p {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.04em;
+  color: var(--color-dark-muted);
+}
+

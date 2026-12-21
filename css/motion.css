@@ -1,0 +1,69 @@
+/* Motion */
+
+@media (prefers-reduced-motion: no-preference) {
+  .console-line {
+    opacity: 0;
+    animation: line-in 0.34s var(--ease-out) forwards;
+  }
+
+  .line-1 { animation-delay: 0.08s; }
+  .line-2 { animation-delay: 0.18s; }
+  .line-3 { animation-delay: 0.26s; }
+  .line-4 { animation-delay: 0.34s; }
+  .line-5 { animation-delay: 0.46s; }
+  .line-6 { animation-delay: 0.56s; }
+  .line-7 { animation-delay: 0.66s; }
+  .line-8 { animation-delay: 0.76s; }
+  .line-9 { animation-delay: 0.92s; }
+
+  .caret {
+    animation: blink 1.15s steps(1, end) infinite;
+    animation-delay: 1.3s;
+  }
+
+  .live-dot {
+    animation: live-pulse 2.2s ease-in-out infinite;
+  }
+}
+
+@keyframes line-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes blink {
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-head,
+    .compare-panel,
+    .feature-card,
+    .steps li,
+    .security-row,
+    .closing-inner {
+      opacity: 0;
+      animation: reveal-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 55%;
+    }
+  }
+}
+
+@keyframes reveal-fade {
+  to {
+    opacity: 1;
+  }
+}
+

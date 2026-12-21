@@ -1,15 +1,5 @@
 (function () {
-  const header = document.querySelector('[data-header]');
   const mobileNav = document.querySelector('.mobile-nav');
-
-  function updateHeader() {
-    if (header) {
-      header.classList.toggle('is-scrolled', window.scrollY > 8);
-    }
-  }
-
-  updateHeader();
-  window.addEventListener('scroll', updateHeader, { passive: true });
 
   if (mobileNav) {
     mobileNav.addEventListener('click', function (event) {

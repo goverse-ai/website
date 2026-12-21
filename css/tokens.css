@@ -1,0 +1,63 @@
+/* Verse AI — product site */
+
+:root {
+  --text-2xs: 0.75rem;
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+  --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+  --text-3xl: clamp(2.5rem, 1rem + 4vw, 5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --color-bg: #f2efe6;
+  --color-surface: #faf8f0;
+  --color-surface-2: #fffdf6;
+  --color-surface-offset: #e9e5d9;
+  --color-text: #161611;
+  --color-text-muted: #5d5a50;
+  --color-text-faint: #6a665c;
+  --color-primary: #c93b12;
+  --color-primary-hover: #a82d0a;
+  --color-primary-text: #a82d0a;
+  --color-line: color-mix(in oklab, var(--color-text) 14%, transparent);
+  --color-line-strong: color-mix(in oklab, var(--color-text) 24%, transparent);
+
+  --color-dark: #13130f;
+  --color-dark-surface: #1b1a15;
+  --color-dark-surface-2: #22211b;
+  --color-dark-text: #ede9dd;
+  --color-dark-muted: #9d988a;
+  --color-dark-line: color-mix(in oklab, var(--color-dark-text) 14%, transparent);
+  --color-dark-line-strong: color-mix(in oklab, var(--color-dark-text) 26%, transparent);
+  --color-accent-dark: #ff5a2b;
+
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+
+  --grid-size: 16px;
+
+  --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --font-display: 'Cabinet Grotesk', 'Helvetica Neue', sans-serif;
+  --font-body: 'Satoshi', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', monospace;
+
+  --header-height: 4.5rem;
+}
+
