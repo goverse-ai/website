@@ -109,6 +109,13 @@ a {
   box-shadow: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .button-primary:active,
+  .button:active {
+    transform: none;
+  }
+}
+
 .button-small {
   min-height: 44px;
   padding: var(--space-2) var(--space-4);
@@ -142,19 +149,34 @@ a {
   text-underline-offset: 0.35em;
   transition:
     color var(--transition-interactive),
-    text-decoration-color var(--transition-interactive);
+    text-decoration-color var(--transition-interactive),
+    transform var(--transition-interactive);
 }
 
-.text-link:hover {
+.text-link:hover,
+.text-link:active {
   color: var(--color-primary-text);
   text-decoration-color: var(--color-primary-text);
+}
+
+.text-link:active {
+  transform: translate(1px, 1px);
 }
 
 .text-link span {
   transition: transform var(--transition-interactive);
 }
 
-.text-link:hover span {
+.text-link:hover span,
+.text-link:active span {
   transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-link:active,
+  .text-link:hover span,
+  .text-link:active span {
+    transform: none;
+  }
 }
 

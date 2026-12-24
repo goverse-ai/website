@@ -10,6 +10,7 @@ The marketing page stays a static HTML/CSS/JS site. Slice 0 removes leftover edi
 - Remove the Perplexity inline-edit script. It is not part of the public page.
 - `--color-text-faint` and primary-as-text meet 4.5:1 on `--color-bg`, `--color-surface`, and `--color-surface-2`.
 - Favicon is the brand mark as an SVG data URL.
+- Cursors are cream, ink, and orange brick PNGs, with the system cursor as fallback.
 - `figcaption` is a direct child of `figure`.
 - Dead rules go: duplicate `.header-cta`, no-op `.is-scrolled`, unused tokens, unused `.architecture-note` / `.c-key` / `.c-num`.
 

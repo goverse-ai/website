@@ -79,6 +79,7 @@
 .desktop-mock {
   background: var(--color-dark);
   border: var(--brick-border) solid var(--color-dark-line-strong);
+  border-radius: var(--radius-lg);
   overflow: visible;
   color: var(--color-dark-text);
   font-family: var(--font-mono);
@@ -279,6 +280,7 @@
   margin-top: var(--space-8);
   padding: var(--space-4) var(--space-5);
   border: var(--brick-border) solid var(--color-line-strong);
+  border-radius: var(--radius-md);
   background: var(--color-surface);
 }
 

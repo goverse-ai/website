@@ -45,9 +45,9 @@
   --color-dark-line-strong: color-mix(in oklab, var(--color-dark-text) 26%, transparent);
   --color-accent-dark: #ff5a2b;
 
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
 
   --grid-size: 32px;
   --brick-border: 2px;

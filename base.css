@@ -19,6 +19,11 @@ html {
   scroll-padding-top: var(--space-16);
 }
 
+html,
+body {
+  cursor: url("./cursors/brick.png") 2 1, auto;
+}
+
 body {
   min-height: 100dvh;
   line-height: 1.6;
@@ -80,7 +85,7 @@ figcaption {
 :focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;
-  border-radius: 0;
+  border-radius: var(--radius-sm);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -95,9 +100,32 @@ figcaption {
 }
 
 button {
-  cursor: pointer;
+  cursor: url("./cursors/brick-pointer.png") 2 1, pointer;
   background: none;
   border: none;
+}
+
+a,
+button,
+summary,
+label,
+[role="button"],
+[role="link"] {
+  cursor: url("./cursors/brick-pointer.png") 2 1, pointer;
+}
+
+input,
+textarea,
+select,
+[contenteditable="true"] {
+  cursor: url("./cursors/brick-text.png") 16 16, text;
+}
+
+button:disabled,
+input:disabled,
+textarea:disabled,
+select:disabled {
+  cursor: url("./cursors/brick.png") 2 1, default;
 }
 
 table {
