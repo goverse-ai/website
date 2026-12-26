@@ -1,6 +1,6 @@
 # verse-website
 
-Static marketing page for Verse. Open `index.html` in a browser, or serve this folder.
+Static marketing page for Verse. Open `index.html` in a browser, or serve this folder. Coding agents follow [AGENTS.md](AGENTS.md).
 
 ```bash
 python -m http.server 4173
